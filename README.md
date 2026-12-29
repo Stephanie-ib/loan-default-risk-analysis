@@ -39,4 +39,4 @@ A consumer lending institution needs to understand the characteristics that driv
 - `docs/` : Data dictionary and cleaning log
 
 ## About Me
-Stephanie Ibrahim - [https://www.linkedin.com/in/stephanie-ibrahim-715a4b292/]
+Stephanie Ibrahim - [LinkedIn](https://www.linkedin.com/in/stephanie-f-ibrahim/) | stephanie.ibrahim.work@gmail.com*
